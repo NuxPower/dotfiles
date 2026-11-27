@@ -3,7 +3,7 @@ hl.config({
     input = {
         touchpad = {
             natural_scroll = true,
-            scroll_factor = 1.35,
+            scroll_factor = 2.0,
             disable_while_typing = true,
         },
     },
